@@ -9,8 +9,8 @@
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    width="841.89001pt"
-   height="595.276pt"
-   viewBox="0 0 841.89001 595.27599"
+   height="300pt"
+   viewBox="0 0 841.89001 299.99999"
    version="1.2"
    id="svg2712"
    sodipodi:docname="topo.svg"
@@ -26,7 +26,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title />
+        <dc:title></dc:title>
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -44,7 +44,7 @@
      id="namedview2714"
      showgrid="false"
      inkscape:zoom="0.84096496"
-     inkscape:cx="471.28029"
+     inkscape:cx="531.33035"
      inkscape:cy="247.7485"
      inkscape:window-x="0"
      inkscape:window-y="19"
@@ -2248,7 +2248,7 @@
   </defs>
   <g
      id="g8344"
-     transform="matrix(2.1511405,0,0,2.154388,-219.31341,-665.01738)"
+     transform="matrix(2.1511405,0,0,2.154388,-219.3134,-812.65538)"
      style="stroke-width:0.4645192">
     <path
        style="fill:none;stroke:#0000ff;stroke-width:0.46279117;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
