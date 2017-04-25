@@ -26,7 +26,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -44,7 +44,7 @@
      id="namedview2714"
      showgrid="false"
      inkscape:zoom="0.84096496"
-     inkscape:cx="446.30898"
+     inkscape:cx="411.23023"
      inkscape:cy="438.00613"
      inkscape:window-x="0"
      inkscape:window-y="19"
@@ -2248,20 +2248,20 @@
   </defs>
   <g
      id="g8344"
-     transform="matrix(3.1949653,0,0,3.2011537,-529.994,-1132.8469)"
-     style="stroke-width:0.31268978">
+     transform="matrix(2.1511405,0,0,2.154388,-219.31341,-665.01738)"
+     style="stroke-width:0.4645192">
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.31152657;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.46279117;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
        d="m 202.67578,478.96484 c -21.69141,-12.52343 -29.125,-40.26172 -16.60156,-61.95703 3.98047,-6.89062 9.71094,-12.62109 16.60156,-16.59765"
        id="path1761"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.24932909;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.37039313;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
        d="m 177.66797,437.25391 c 0.8789,-0.0508 2.33984,-1.5 2.52734,-1.91407 0.0977,0.44532 1.22656,2.16407 2.07422,2.39453"
        id="path1763"
        inkscape:connector-curvature="0" />
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1767">
       <use
          xlink:href="#glyph13-1"
@@ -2270,10 +2270,10 @@
          id="use1765"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1771">
       <use
          xlink:href="#glyph14-1"
@@ -2282,20 +2282,20 @@
          id="use1769"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.31152657;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.46279117;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
        d="m 248.03125,478.96484 c -14.03125,8.10157 -31.32422,8.10157 -45.35547,0"
        id="path1773"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.24924573;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.3702693;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
        d="m 225.42187,487.42187 c -0.0977,-0.875 -1.61718,-2.25781 -2.04296,-2.42187 0.4414,-0.125 2.09375,-1.33984 2.28515,-2.19531"
        id="path1775"
        inkscape:connector-curvature="0" />
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1779">
       <use
          xlink:href="#glyph13-1"
@@ -2304,10 +2304,10 @@
          id="use1777"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1783">
       <use
          xlink:href="#glyph14-2"
@@ -2316,20 +2316,20 @@
          id="use1781"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.31152657;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.46279117;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
        d="m 248.03125,400.40625 c 21.69141,12.52344 29.125,40.26172 16.60156,61.95312 -3.98047,6.89454 -9.70703,12.6211 -16.60156,16.60157"
        id="path1785"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.24932909;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.37039313;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
        d="m 273.03906,442.11328 c -0.8789,0.0547 -2.33594,1.5 -2.52734,1.91797 -0.0977,-0.44531 -1.22656,-2.16406 -2.07422,-2.39844"
        id="path1787"
        inkscape:connector-curvature="0" />
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1791">
       <use
          xlink:href="#glyph13-1"
@@ -2338,10 +2338,10 @@
          id="use1789"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1795">
       <use
          xlink:href="#glyph14-3"
@@ -2350,20 +2350,20 @@
          id="use1793"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.31152657;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.46279117;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
        d="m 202.67578,400.40625 c 14.03125,-8.10156 31.32422,-8.10156 45.35547,0"
        id="path1797"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.24924573;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.3702693;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
        d="m 225.28516,391.94922 c 0.0977,0.875 1.61718,2.25391 2.04297,2.42187 -0.44141,0.1211 -2.09375,1.33594 -2.28516,2.19532"
        id="path1799"
        inkscape:connector-curvature="0" />
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1803">
       <use
          xlink:href="#glyph13-1"
@@ -2372,10 +2372,10 @@
          id="use1801"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1807">
       <use
          xlink:href="#glyph14-4"
@@ -2384,20 +2384,20 @@
          id="use1805"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.31152657;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.46279117;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
        d="M 248.03125,439.68359 H 202.67578"
        id="path1809"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.24921687;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.37022641;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
        d="m 225.65234,441.99609 c -0.14453,-0.86718 -1.73437,-2.16797 -2.16797,-2.3125 0.4336,-0.14453 2.02344,-1.4414 2.16797,-2.30859"
        id="path1811"
        inkscape:connector-curvature="0" />
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1815">
       <use
          xlink:href="#glyph13-1"
@@ -2406,10 +2406,10 @@
          id="use1813"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1819">
       <use
          xlink:href="#glyph14-5"
@@ -2418,20 +2418,20 @@
          id="use1817"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.31152657;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.46279117;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
        d="M 202.67578,439.68359 V 400.40625"
        id="path1821"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.24921687;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.37022641;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
        d="m 200.36328,420.64453 c 0.86719,-0.14453 2.16797,-1.73047 2.3125,-2.16406 0.14453,0.43359 1.44531,2.01953 2.3125,2.16406"
        id="path1823"
        inkscape:connector-curvature="0" />
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1827">
       <use
          xlink:href="#glyph13-1"
@@ -2440,10 +2440,10 @@
          id="use1825"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1831">
       <use
          xlink:href="#glyph14-6"
@@ -2452,20 +2452,20 @@
          id="use1829"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.31152657;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.46279117;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
        d="m 202.67578,439.68359 v 39.28125"
        id="path1833"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.24921687;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.37022641;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
        d="m 204.98828,458.72266 c -0.86719,0.14453 -2.16797,1.73437 -2.3125,2.16796 -0.14453,-0.43359 -1.44531,-2.02343 -2.3125,-2.16796"
        id="path1835"
        inkscape:connector-curvature="0" />
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1839">
       <use
          xlink:href="#glyph13-1"
@@ -2474,10 +2474,10 @@
          id="use1837"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1843">
       <use
          xlink:href="#glyph14-7"
@@ -2486,20 +2486,20 @@
          id="use1841"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.31152657;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.46279117;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
        d="M 248.03125,478.96484 V 439.68359"
        id="path1845"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.24921687;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.37022641;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
        d="m 245.71875,459.92578 c 0.86719,-0.14453 2.16797,-1.73437 2.3125,-2.16797 0.14453,0.4336 1.44531,2.02344 2.3125,2.16797"
        id="path1847"
        inkscape:connector-curvature="0" />
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1851">
       <use
          xlink:href="#glyph13-1"
@@ -2508,10 +2508,10 @@
          id="use1849"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1855">
       <use
          xlink:href="#glyph14-8"
@@ -2520,20 +2520,20 @@
          id="use1853"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.31152657;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.46279117;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
        d="m 248.03125,400.40625 v 39.27734"
        id="path1857"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.24921687;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.37022641;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
        d="m 250.34375,419.44531 c -0.86719,0.14453 -2.16797,1.73438 -2.3125,2.16406 -0.14453,-0.42968 -1.44531,-2.01953 -2.3125,-2.16406"
        id="path1859"
        inkscape:connector-curvature="0" />
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1863">
       <use
          xlink:href="#glyph13-1"
@@ -2542,10 +2542,10 @@
          id="use1861"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1867">
       <use
          xlink:href="#glyph14-9"
@@ -2554,40 +2554,40 @@
          id="use1865"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <path
-       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.4645192"
        d="m 204.26953,478.96484 c 0,-0.88281 -0.71484,-1.59375 -1.59375,-1.59375 -0.87891,0 -1.59375,0.71094 -1.59375,1.59375 0,0.87891 0.71484,1.59375 1.59375,1.59375 0.87891,0 1.59375,-0.71484 1.59375,-1.59375 z m 0,0"
        id="path1869"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.4645192"
        d="m 249.625,478.96484 c 0,-0.88281 -0.71094,-1.59375 -1.59375,-1.59375 -0.87891,0 -1.59375,0.71094 -1.59375,1.59375 0,0.87891 0.71484,1.59375 1.59375,1.59375 0.88281,0 1.59375,-0.71484 1.59375,-1.59375 z m 0,0"
        id="path1871"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.4645192"
        d="m 249.625,400.40625 c 0,-0.88281 -0.71094,-1.59375 -1.59375,-1.59375 -0.87891,0 -1.59375,0.71094 -1.59375,1.59375 0,0.87891 0.71484,1.59375 1.59375,1.59375 0.88281,0 1.59375,-0.71484 1.59375,-1.59375 z m 0,0"
        id="path1873"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.4645192"
        d="m 204.26953,400.40625 c 0,-0.88281 -0.71484,-1.59375 -1.59375,-1.59375 -0.87891,0 -1.59375,0.71094 -1.59375,1.59375 0,0.87891 0.71484,1.59375 1.59375,1.59375 0.87891,0 1.59375,-0.71484 1.59375,-1.59375 z m 0,0"
        id="path1875"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.4645192"
        d="m 204.26953,439.68359 c 0,-0.8789 -0.71484,-1.59375 -1.59375,-1.59375 -0.87891,0 -1.59375,0.71485 -1.59375,1.59375 0,0.88282 0.71484,1.59375 1.59375,1.59375 0.87891,0 1.59375,-0.71093 1.59375,-1.59375 z m 0,0"
        id="path1877"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.4645192"
        d="m 249.625,439.68359 c 0,-0.8789 -0.71094,-1.59375 -1.59375,-1.59375 -0.87891,0 -1.59375,0.71485 -1.59375,1.59375 0,0.88282 0.71484,1.59375 1.59375,1.59375 0.88281,0 1.59375,-0.71093 1.59375,-1.59375 z m 0,0"
        id="path1879"
        inkscape:connector-curvature="0" />
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1883">
       <use
          xlink:href="#glyph3-8"
@@ -2596,20 +2596,20 @@
          id="use1881"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.31152657;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.46279117;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
        d="m 347.24609,400.40625 c -21.69531,12.52344 -29.125,40.26172 -16.60156,61.95312 3.97656,6.89454 9.70703,12.6211 16.60156,16.60157"
        id="path1885"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.24932909;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.37039313;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
        d="m 326.83594,441.63281 c -0.84766,0.23438 -1.97266,1.95313 -2.07422,2.39844 -0.1875,-0.41797 -1.64453,-1.86328 -2.52344,-1.91797"
        id="path1887"
        inkscape:connector-curvature="0" />
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1891">
       <use
          xlink:href="#glyph13-1"
@@ -2618,10 +2618,10 @@
          id="use1889"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1895">
       <use
          xlink:href="#glyph14-1"
@@ -2630,20 +2630,20 @@
          id="use1893"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.31152657;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.46279117;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
        d="m 392.60156,478.96484 c -14.03125,8.10157 -31.32422,8.10157 -45.35547,0"
        id="path1897"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.24924573;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.3702693;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
        d="m 369.99219,487.42187 c -0.10157,-0.87499 -1.6211,-2.25781 -2.04688,-2.42187 0.44141,-0.125 2.09766,-1.33984 2.28516,-2.19531"
        id="path1899"
        inkscape:connector-curvature="0" />
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1903">
       <use
          xlink:href="#glyph13-1"
@@ -2652,10 +2652,10 @@
          id="use1901"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1909">
       <use
          xlink:href="#glyph14-4"
@@ -2664,7 +2664,7 @@
          id="use1905"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
       <use
          xlink:href="#glyph14-10"
          x="372.41751"
@@ -2672,20 +2672,20 @@
          id="use1907"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.31152657;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.46279117;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
        d="m 392.60156,478.96484 c 21.69141,-12.52343 29.125,-40.26172 16.59766,-61.95703 -3.97656,-6.89062 -9.70703,-12.62109 -16.59766,-16.59765"
        id="path1911"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.24932909;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.37039313;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
        d="m 413.00781,437.73438 c 0.84766,-0.23047 1.97266,-1.94922 2.07422,-2.39454 0.1875,0.41407 1.64844,1.86329 2.52344,1.91407"
        id="path1913"
        inkscape:connector-curvature="0" />
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1917">
       <use
          xlink:href="#glyph13-1"
@@ -2694,10 +2694,10 @@
          id="use1915"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1921">
       <use
          xlink:href="#glyph14-3"
@@ -2706,20 +2706,20 @@
          id="use1919"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.31152657;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.46279117;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
        d="m 392.60156,400.40625 c -14.03125,-8.10156 -31.32422,-8.10156 -45.35547,0"
        id="path1923"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.24924573;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.3702693;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
        d="m 370.23047,396.56641 c -0.1875,-0.85938 -1.84375,-2.07422 -2.28516,-2.19532 0.42578,-0.16796 1.94531,-1.54687 2.04688,-2.42187"
        id="path1925"
        inkscape:connector-curvature="0" />
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1929">
       <use
          xlink:href="#glyph13-1"
@@ -2728,10 +2728,10 @@
          id="use1927"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1933">
       <use
          xlink:href="#glyph14-2"
@@ -2740,20 +2740,20 @@
          id="use1931"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.31152657;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.46279117;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
        d="m 347.24219,439.68359 h 45.35937"
        id="path1935"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.24921687;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.37022641;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
        d="m 369.625,437.375 c 0.14453,0.86719 1.73437,2.16406 2.16797,2.30859 -0.4336,0.14453 -2.02344,1.44532 -2.16797,2.3125"
        id="path1937"
        inkscape:connector-curvature="0" />
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1941">
       <use
          xlink:href="#glyph13-1"
@@ -2762,10 +2762,10 @@
          id="use1939"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1945">
       <use
          xlink:href="#glyph14-5"
@@ -2774,20 +2774,20 @@
          id="use1943"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.31152657;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.46279117;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
        d="m 347.24609,478.96484 -0.004,-39.28125"
        id="path1947"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.24921687;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.37022641;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
        d="m 344.93359,459.92578 c 0.86719,-0.14453 2.16797,-1.73437 2.3125,-2.16797 0.14063,0.4336 1.44141,2.02344 2.3086,2.16797"
        id="path1949"
        inkscape:connector-curvature="0" />
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1953">
       <use
          xlink:href="#glyph13-1"
@@ -2796,10 +2796,10 @@
          id="use1951"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1957">
       <use
          xlink:href="#glyph14-9"
@@ -2808,20 +2808,20 @@
          id="use1955"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.31152657;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.46279117;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
        d="m 392.60156,439.68359 v 39.28125"
        id="path1959"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.24921687;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.37022641;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
        d="m 394.91016,458.72266 c -0.86329,0.14453 -2.16407,1.73437 -2.3086,2.16796 -0.14453,-0.43359 -1.44531,-2.02343 -2.3125,-2.16796"
        id="path1961"
        inkscape:connector-curvature="0" />
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1965">
       <use
          xlink:href="#glyph13-1"
@@ -2830,10 +2830,10 @@
          id="use1963"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1969">
       <use
          xlink:href="#glyph14-6"
@@ -2842,25 +2842,25 @@
          id="use1967"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.31152657;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.46279117;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
        d="M 392.60156,439.68359 372.19141,422.00781"
        id="path1971"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.31152657;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.46279117;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
        d="M 367.65625,418.08203 347.24609,400.40625"
        id="path1973"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.24920928;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.37021515;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
        d="m 356.85156,411.79297 c 0.46094,-0.75 0.10938,-2.77344 -0.125,-3.16406 0.42188,0.17578 2.47266,0.23046 3.15235,-0.33204"
        id="path1975"
        inkscape:connector-curvature="0" />
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1979">
       <use
          xlink:href="#glyph13-1"
@@ -2869,10 +2869,10 @@
          id="use1977"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1983">
       <use
          xlink:href="#glyph14-7"
@@ -2881,25 +2881,25 @@
          id="use1981"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.31152657;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.46279117;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
        d="m 392.60156,400.40625 -22.67969,19.64062"
        id="path1985"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.24920928;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.37021515;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
        d="m 383.57813,411.26563 c -0.67579,-0.5586 -2.73047,-0.50391 -3.15235,-0.32813 0.23438,-0.39453 0.58594,-2.41797 0.12891,-3.16797"
        id="path1987"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:none;stroke:#0000ff;stroke-width:0.31152657;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
+       style="fill:none;stroke:#0000ff;stroke-width:0.46279117;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1"
        d="m 369.92187,420.04687 -22.67968,19.63672"
        id="path1989"
        inkscape:connector-curvature="0" />
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1993">
       <use
          xlink:href="#glyph13-1"
@@ -2908,10 +2908,10 @@
          id="use1991"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g1997">
       <use
          xlink:href="#glyph14-8"
@@ -2920,40 +2920,40 @@
          id="use1995"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
     <path
-       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.4645192"
        d="m 348.83984,478.96484 c 0,-0.88281 -0.71484,-1.59375 -1.59375,-1.59375 -0.88281,0 -1.59765,0.71094 -1.59765,1.59375 0,0.87891 0.71484,1.59375 1.59765,1.59375 0.87891,0 1.59375,-0.71484 1.59375,-1.59375 z m 0,0"
        id="path1999"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.4645192"
        d="m 394.19531,478.96484 c 0,-0.88281 -0.71484,-1.59375 -1.59375,-1.59375 -0.88281,0 -1.59765,0.71094 -1.59765,1.59375 0,0.87891 0.71484,1.59375 1.59765,1.59375 0.87891,0 1.59375,-0.71484 1.59375,-1.59375 z m 0,0"
        id="path2001"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.4645192"
        d="m 394.19531,400.40625 c 0,-0.88281 -0.71484,-1.59375 -1.59375,-1.59375 -0.88281,0 -1.59765,0.71094 -1.59765,1.59375 0,0.87891 0.71484,1.59375 1.59765,1.59375 0.87891,0 1.59375,-0.71484 1.59375,-1.59375 z m 0,0"
        id="path2003"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.4645192"
        d="m 348.83984,400.40625 c 0,-0.88281 -0.71484,-1.59375 -1.59375,-1.59375 -0.88281,0 -1.59765,0.71094 -1.59765,1.59375 0,0.87891 0.71484,1.59375 1.59765,1.59375 0.87891,0 1.59375,-0.71484 1.59375,-1.59375 z m 0,0"
        id="path2005"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.4645192"
        d="m 348.83594,439.68359 c 0,-0.8789 -0.71094,-1.59375 -1.59375,-1.59375 -0.87891,0 -1.59375,0.71485 -1.59375,1.59375 0,0.88282 0.71484,1.59375 1.59375,1.59375 0.88281,0 1.59375,-0.71093 1.59375,-1.59375 z m 0,0"
        id="path2007"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.4645192"
        d="m 394.19531,439.68359 c 0,-0.8789 -0.71484,-1.59375 -1.59375,-1.59375 -0.88281,0 -1.59375,0.71485 -1.59375,1.59375 0,0.88282 0.71094,1.59375 1.59375,1.59375 0.87891,0 1.59375,-0.71093 1.59375,-1.59375 z m 0,0"
        id="path2009"
        inkscape:connector-curvature="0" />
     <g
-       style="fill:#000000;fill-opacity:1;stroke-width:0.31268978"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.4645192"
        id="g2013">
       <use
          xlink:href="#glyph3-9"
@@ -2962,7 +2962,7 @@
          id="use2011"
          width="100%"
          height="100%"
-         style="stroke-width:0.31268978" />
+         style="stroke-width:0.4645192" />
     </g>
   </g>
 </svg>
